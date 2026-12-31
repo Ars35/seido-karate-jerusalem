@@ -1,43 +1,109 @@
-<!DOCTYPE html>
-<html lang="he" dir="rtl" data-theme="blue">
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="red">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#102c63">
-  <meta name="description" content="סאידו קראטה ירושלים – כל הדרכים ליצור איתנו קשר.">
-  <title>סאידו קראטה ירושלים | יצירת קשר</title>
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="סאידו קראטה בירושלים בהדרכת יאיר קוסקס. אימוני קראטה והגנה עצמית לילדים, לנוער ולמבוגרים בבית הספר אילנות.">
+  <title>סאידו קראטה ירושלים | Seido Karate Jerusalem</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" as="image" href="assets/circle.webp">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="shell">
-    <article class="card" aria-labelledby="club-name">
-      <header class="heading">
-        <span class="eyebrow" lang="en" dir="ltr">SEIDO KARATE · JERUSALEM</span>
-        <div class="logo-frame"><img id="club-logo" src="assets/logos/logo-1.webp" width="650" height="812" alt="לוגו סאידו קראטה ירושלים" fetchpriority="high"></div>
-        <h1 id="club-name">סאידו קראטה ירושלים</h1>
-        <p class="subtitle">בהנהלת יאיר קוסקס, דאן 4</p>
-      </header>
-      <section class="contact" aria-label="דרכים ליצירת קשר">
-        <h2>בואו להכיר אותנו</h2>
-        <p>בחרו איך ליצור איתנו קשר או לעקוב אחרינו</p>
-        <a class="social whatsapp" href="https://wa.me/972543309282" target="_blank" rel="noopener noreferrer">
-          <img src="assets/icons/whatsapp.svg" alt="" width="28" height="28">
-          <span class="social-text"><strong lang="en" dir="ltr">WhatsApp</strong><small>שלחו לנו הודעה</small></span><span class="arrow" aria-hidden="true">←</span>
-        </a>
-        <a class="social instagram" href="https://www.instagram.com/seidokaratejeru?knvt=MWFndnVkcjd0Nnh5Zg==" target="_blank" rel="noopener noreferrer">
-          <img src="assets/icons/instagram.svg" alt="" width="28" height="28">
-          <span class="social-text"><strong lang="en" dir="ltr">Instagram</strong><small>עקבו אחרינו</small></span><span class="arrow" aria-hidden="true">←</span>
-        </a>
-        <a class="social facebook" href="https://www.facebook.com/profile.php?id=100070959488107" target="_blank" rel="noopener noreferrer">
-          <img src="assets/icons/facebook.svg" alt="" width="28" height="28">
-          <span class="social-text"><strong lang="en" dir="ltr">Facebook</strong><small>בקרו בעמוד שלנו</small></span><span class="arrow" aria-hidden="true">←</span>
-        </a>
-        <a class="call" href="tel:+972543309282"><img src="assets/icons/phone.svg" alt="" width="20" height="20"><span>התקשרו אלינו</span><bdi class="number">054-330-9282</bdi></a>
-      </section>
-      <footer><span lang="en" dir="ltr">SEIDO KARATE</span><span aria-hidden="true"> • </span><span>ירושלים</span></footer>
-    </article>
-    <button class="theme-switch" id="theme-switch" type="button" hidden aria-label="החלפת עיצוב">↻ <span>החלפת עיצוב</span></button>
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M3 21l1.3-4.6a9.1 9.1 0 1 1 3.5 3.3L3 21Z"/>
+      <path fill="currentColor" stroke="none" d="M8.5 6.9C8 6.8 6.9 8 7 9.2c.1 2.8 4.7 7.6 8.1 7.4 1.2 0 2.3-1.2 2.3-2.3 0-.4-2.6-1.7-3-1.6-.3 0-1 1.4-1.4 1.3-1.1-.4-3.1-2.3-3.6-3.3-.1-.4 1.2-1.1 1.1-1.5L9.4 7Z"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3h2l2.2 5.1-2.1 2.3a15 15 0 0 0 5.6 5.6l2.2-2.2L21 16v2a3 3 0 0 1-3.3 3A17.7 17.7 0 0 1 3 6.3 3 3 0 0 1 6 3Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle fill="currentColor" stroke="none" cx="17.6" cy="6.4" r="1.2"/></symbol>
+    <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M15.3 22v-9h3l.5-3.6h-3.5V7c0-1.1.3-1.9 1.8-1.9H19V2.2C17.9 2 17 2 16.1 2 13 2 11 3.8 11 7.1v2.3H8V13h3v9Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <header id="home">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="סאידו קראטה ירושלים">
+        <span class="mark" aria-hidden="true"><img src="assets/gold.webp" class="gold" alt=""><img src="assets/ink.webp" class="ink" alt=""></span>
+        <span lang="en" dir="ltr">SEIDO KARATE<small>JERUSALEM</small></span>
+      </a>
+      <nav aria-label="ניווט ראשי">
+        <a href="#groups">קבוצות אימון</a>
+        <a href="#location">איך מגיעים</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+      <div class="themes" role="group" aria-label="בחירת צבעי האתר" hidden>
+        <button data-choice="gold" type="button" aria-pressed="false">זהב</button>
+        <button data-choice="red" type="button" aria-pressed="true">אדום</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap poster">
+        <div class="visual"><img class="fighter" src="assets/portrait.webp" alt="יאיר קוסקס מדגים אגרוף באימון סאידו קראטה" width="1272" height="998" fetchpriority="high"></div>
+        <div class="intro">
+          <p class="eyebrow"><i></i>קראטה מסורתי והגנה עצמית</p>
+          <h1 id="title">סאידו קראטה <span>ירושלים</span></h1>
+          <p class="sub">אימונים לילדים, לנוער ולמבוגרים<br>בהדרכת יאיר קוסקס</p>
+          <div class="actions">
+            <a class="key" href="https://wa.me/972543309282" data-message="שלום יאיר, אשמח לקבל פרטים על אימוני סאידו קראטה בירושלים." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>לפרטים בוואטסאפ</a>
+            <a class="call" href="tel:+972543309282" aria-label="חיוג למועדון 054-330-9282"><svg aria-hidden="true"><use href="#phone"/></svg><bdi>054-330-9282</bdi></a>
+          </div>
+          <div class="networks" dir="ltr" aria-label="רשתות חברתיות" role="group">
+            <a lang="en" href="https://www.instagram.com/seidokaratejeru/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+            <a lang="en" href="https://www.facebook.com/profile.php?id=100070959488107" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="programs" id="groups" aria-labelledby="groupTitle">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 id="groupTitle"><i></i>קבוצות אימון</h2>
+          <p>בחרו קבוצה לבירור שעות האימון בוואטסאפ</p>
+        </div>
+        <div class="photos">
+          <a class="kids" href="https://wa.me/972543309282" data-message="שלום יאיר, מתי מתקיימים אימוני הקראטה לילדים בירושלים? אשמח לדעת מאיזה גיל אפשר להצטרף." target="_blank" rel="noopener noreferrer">
+            <span>ילדים<svg aria-hidden="true"><use href="#wa"/></svg></span>
+          </a>
+          <a class="youth" href="https://wa.me/972543309282" data-message="שלום יאיר, אשמח לדעת באילו ימים ובאילו שעות מתקיימים אימוני הקראטה לנוער בירושלים ואיך מצטרפים." target="_blank" rel="noopener noreferrer">
+            <span>נוער<svg aria-hidden="true"><use href="#wa"/></svg></span>
+          </a>
+          <a class="adults" href="https://wa.me/972543309282" data-message="שלום יאיר, אשמח לקבל פרטים על אימוני הקראטה למבוגרים בירושלים. מתי מתקיים האימון הקרוב ואיך מצטרפים?" target="_blank" rel="noopener noreferrer">
+            <span>מבוגרים<svg aria-hidden="true"><use href="#wa"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
+  <footer>
+    <div class="wrap bottom">
+      <section id="location">
+        <h2><i></i>איך מגיעים?</h2>
+        <p>אולם הספורט של בית הספר אילנות<br>רחוב הורקניה 21, ירושלים</p>
+        <div class="routes" role="group" aria-label="בחירת אפליקציית ניווט">
+          <a class="map" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=הורקניה+21+ירושלים" aria-label="פתיחת כתובת האולם במפות גוגל">
+            <svg aria-hidden="true"><use href="#pin"/></svg><bdi lang="en">Google Maps</bdi>
+          </a>
+          <a class="map" target="_blank" rel="noopener noreferrer" href="https://waze.com/ul?q=%D7%94%D7%95%D7%A8%D7%A7%D7%A0%D7%99%D7%94%2021%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;navigate=yes" aria-label="ניווט לאולם באמצעות Waze">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 3 3 11l7.5 2.5L13 21Z"/></svg><bdi lang="en">Waze</bdi>
+          </a>
+        </div>
+      </section>
+      <section id="contact">
+        <h2><i></i>יצירת קשר</h2>
+        <a class="contact" href="tel:+972543309282"><svg aria-hidden="true"><use href="#phone"/></svg><bdi>054-330-9282</bdi></a>
+        <a class="contact" href="mailto:seidokaratejeru@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><bdi>seidokaratejeru@gmail.com</bdi></a>
+      </section>
+      <section>
+        <h2><i></i>עקבו אחרינו</h2>
+        <a class="contact" href="https://www.instagram.com/seidokaratejeru/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+        <a class="contact" href="https://www.facebook.com/profile.php?id=100070959488107" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+      </section>
+    </div>
+  </footer>
 </body>
 </html>
